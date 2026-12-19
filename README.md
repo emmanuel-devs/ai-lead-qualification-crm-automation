@@ -18,6 +18,13 @@ The architecture separates lead intake, AI qualification, follow-up scheduling a
 
 > Portfolio disclosure: This project uses synthetic lead data and simulated external-service responses during testing. It demonstrates workflow architecture and decision logic. It is not presented as a fully live production deployment.
 
+## Visual Architecture & Evidence
+
+The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). They are based on the saved n8n workflow nodes and connections and show the main intake flow, AI qualification, follow-up tracking, shared error handling and overall system data flow.
+
+Genuine n8n canvas screenshots and supporting CRM/test evidence will be added under [docs/screenshots](docs/screenshots/README.md). The screenshot guide lists the recommended captures and privacy precautions.
+
+
 ---
 
 ## 1. System Architecture
