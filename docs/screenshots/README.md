@@ -6,7 +6,7 @@ This folder contains eight genuine screenshots captured from the n8n workflow ed
 
 1. `Lead Intake & Validation (Main).PNG` — main intake canvas showing the validation, duplicate-check, AI qualification, routing and draft-tracking branches.
 2. `Lead System - AI Qualification & Scoring.PNG` — AI sub-workflow showing the qualification input, configuration, AI assessment and response-validation nodes.
-3. `Lead System - Follow-up Tracking.PNG` — scheduled follow-up overview showing the due-lead lookup, follow-up limit decision and its two outcomes. Some internal nodes are collapsed in this capture.
+3. `Lead System - Follow-up Tracking.PNG` — scheduled follow-up overview showing the due-lead lookup, follow-up limit decision and its two outcomes. The refreshed capture shows all ten nodes and both decision branches in one view.
 4. `Lead System - Error Handling & Monitoring.PNG` — shared error workflow showing failure classification, Slack notification and fallback email branches.
 
 ## Airtable CRM schema screenshots
