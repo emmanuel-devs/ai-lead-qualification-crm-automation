@@ -22,7 +22,7 @@ The Airtable captures show the configured schema with an empty grid. They docume
 
 - Workflow screenshots show the saved canvas structure and node connections; they do not by themselves prove that a workflow is active or that every external service operation succeeded.
 - The AI qualification screenshot shows the workflow's four-node structure. The AI node is pinned in the captured editor view.
-- The follow-up screenshot has collapsed internal nodes; consult [the architecture diagrams](../architecture.md) and the root README for the documented processing sequence.
+- The refreshed follow-up screenshot shows all ten nodes and both decision branches in one view; consult [the architecture diagrams](../architecture.md) and the root README for the documented processing sequence.
 - The error-handler fallback email is configured but has not been live-tested because it could send a real message.
 - Test executions used synthetic data and pinned external-node outputs. Do not describe those results as live customer transactions or verified external writes.
 
