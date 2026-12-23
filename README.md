@@ -20,10 +20,59 @@ The architecture separates lead intake, AI qualification, follow-up scheduling a
 
 ## Visual Architecture & Evidence
 
-The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). They are based on the saved n8n workflow nodes and connections and show the main intake flow, AI qualification, follow-up tracking, shared error handling and overall system data flow.
+The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). The screenshots below show the actual n8n workflow canvases and Airtable CRM field configuration captured from the project.
 
-Genuine n8n canvas screenshots and supporting CRM/test evidence will be added under [docs/screenshots](docs/screenshots/README.md). The screenshot guide lists the recommended captures and privacy precautions.
+These images document the implemented workflow structure and CRM schema. They do not claim live customer processing or independently prove that external Airtable, Slack or Gmail actions succeeded. Test limitations are described in [Testing and Verification](#5-testing-and-verification).
 
+### n8n workflow canvases
+
+#### 1. Lead Intake & Validation — main workflow
+
+The main orchestration workflow receives enquiries, validates and normalizes lead data, checks for duplicates, invokes AI qualification, routes leads and records draft-approval status.
+
+![Main Lead Intake and Validation workflow](docs/screenshots/Lead%20Intake%20%26%20Validation%20(Main).PNG)
+
+#### 2. AI Qualification & Scoring
+
+A reusable sub-workflow receives lead details, applies qualification configuration, requests an AI assessment and validates the structured response.
+
+![AI Qualification and Scoring workflow](docs/screenshots/Lead%20System%20-%20AI%20Qualification%20%26%20Scoring.PNG)
+
+#### 3. Follow-up Tracking
+
+The scheduled follow-up workflow identifies due leads, checks the follow-up limit and branches to draft preparation or a stop condition. Some internal nodes are collapsed in this canvas capture.
+
+![Follow-up Tracking workflow](docs/screenshots/Lead%20System%20-%20Follow-up%20Tracking.PNG)
+
+#### 4. Error Handling & Monitoring
+
+The shared error workflow classifies failures, attempts a Slack alert and includes a fallback email branch. The fallback email path has not been live-tested because it could send a real message.
+
+![Error Handling and Monitoring workflow](docs/screenshots/Lead%20System%20-%20Error%20Handling%20%26%20Monitoring.PNG)
+
+### Airtable CRM schema
+
+The **Agency CRM → Leads** table is configured with 22 fields covering lead identity, business and enquiry details, AI qualification, review status and follow-up tracking. The screenshots are split horizontally so the field names remain readable. Repeated anchor columns between captures help show continuity across the wide table.
+
+**Fields 1–7 — lead identity and business details**
+
+![CRM schema part 1](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%201.PNG)
+
+**Fields 8–14 — enquiry details and qualification**
+
+![CRM schema part 2](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%202.PNG)
+
+**Fields 15–20 — AI reasoning, review and validation**
+
+![CRM schema part 3](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%203.PNG)
+
+**Fields 21–22 — follow-up tracking fields**
+
+![CRM schema part 4](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%204.PNG)
+
+The Airtable grid is intentionally shown without customer records. These captures document the configured schema, not populated or processed lead data.
+
+For the evidence inventory and capture notes, see the [Screenshot Evidence Guide](docs/screenshots/README.md).
 
 ---
 
