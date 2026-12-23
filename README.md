@@ -40,7 +40,7 @@ A reusable sub-workflow receives lead details, applies qualification configurati
 
 #### 3. Follow-up Tracking
 
-The scheduled follow-up workflow identifies due leads, checks the follow-up limit and branches to draft preparation or a stop condition. Some internal nodes are collapsed in this canvas capture.
+The scheduled follow-up workflow identifies due leads, checks the follow-up limit and branches to draft preparation or a stop condition. The refreshed canvas exposes both decision branches and all ten nodes in one view.
 
 ![Follow-up Tracking workflow](docs/screenshots/Lead%20System%20-%20Follow-up%20Tracking.PNG)
 
