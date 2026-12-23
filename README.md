@@ -46,7 +46,7 @@ The scheduled follow-up workflow identifies due leads, checks the follow-up limi
 
 #### 4. Error Handling & Monitoring
 
-The shared error workflow classifies failures, attempts a Slack alert and includes a fallback email branch. The fallback email path has not been live-tested because it could send a real message.
+The shared error workflow classifies failures, attempts a Slack alert and includes a fallback email branch. Its recoverability label is guidance for an operator to assess and retry an execution manually; it does not automatically retry failed workflows. The fallback email path has not been live-tested because it could send a real message.
 
 ![Error Handling and Monitoring workflow](docs/screenshots/Lead%20System%20-%20Error%20Handling%20%26%20Monitoring.PNG)
 
@@ -167,7 +167,7 @@ Processing sequence:
 3. Alert Admin in Slack — attempts to notify the administrator.
 4. Fallback Email to Admin — provides an alternative notification route if Slack fails.
 
-The error handler is configured as the shared error workflow for the main, AI qualification and follow-up workflows.
+The error handler is configured as the shared error workflow for the main, AI qualification and follow-up workflows. Its recoverability classification is advisory: it identifies errors that may be safe for an operator to retry, but no automatic retry loop is implemented.
 
 The fallback email node is configured to send an email. This branch has not been live-tested because doing so could send a real message.
 
@@ -264,7 +264,7 @@ The Slack-to-email fallback is structurally connected but has not been dynamical
 | Live external integration verification | Pending |
 | Human approval and controlled sending | Pending |
 | Structured enquiry-history storage | Future improvement |
-| Visual canvas organization | Needs improvement |
+| Follow-up canvas organization | Updated; all ten nodes and both branches visible |
 
 ---
 
