@@ -54,19 +54,19 @@ The shared error workflow classifies failures, attempts a Slack alert and includ
 
 The **Agency CRM → Leads** table is configured with 22 fields covering lead identity, business and enquiry details, AI qualification, review status and follow-up tracking. The screenshots are split horizontally so the field names remain readable. Repeated anchor columns between captures help show continuity across the wide table.
 
-**Fields 1–7 — lead identity and business details**
+**Lead identity and business details**
 
 ![CRM schema part 1](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%201.PNG)
 
-**Fields 8–14 — enquiry details and qualification**
+**Enquiry details and qualification**
 
 ![CRM schema part 2](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%202.PNG)
 
-**Fields 15–20 — AI reasoning, review and validation**
+**AI reasoning, review and validation**
 
 ![CRM schema part 3](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%203.PNG)
 
-**Fields 21–22 — follow-up tracking fields**
+**Follow-up tracking fields**
 
 ![CRM schema part 4](docs/screenshots/CRM%20Schema%20%E2%80%93%20Part%204.PNG)
 
