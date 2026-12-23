@@ -4,7 +4,7 @@ This folder contains eight genuine screenshots captured from the n8n workflow ed
 
 ## n8n workflow screenshots
 
-1. `Lead Intake & Validation (Main).PNG` — main intake canvas showing the validation, duplicate-check, AI qualification, routing and draft-tracking branches. **Refresh required:** the saved workflow canvas has since been rearranged, so this image shows the previous layout.
+1. `Lead Intake & Validation (Main).PNG` — main intake canvas showing the validation, duplicate-check, AI qualification, routing and draft-tracking branches. The refreshed capture shows all 23 nodes and the exception branches in one view.
 2. `Lead System - AI Qualification & Scoring.PNG` — AI sub-workflow showing the qualification input, configuration, AI assessment and response-validation nodes.
 3. `Lead System - Follow-up Tracking.PNG` — scheduled follow-up overview showing the due-lead lookup, follow-up limit decision and its two outcomes. The refreshed capture shows all ten nodes and both decision branches in one view.
 4. `Lead System - Error Handling & Monitoring.PNG` — shared error workflow showing failure classification, Slack notification and fallback email branches.
@@ -20,9 +20,9 @@ The Airtable captures show the configured schema with an empty grid. They docume
 
 ## Evidence and verification boundaries
 
-- Workflow screenshots show the canvas structure and node connections at the time of capture; they do not by themselves prove that a workflow is active or that every external service operation succeeded. The main intake screenshot is older than the current saved canvas and should be replaced with a fresh capture.
+- Workflow screenshots show the canvas structure and node connections at the time of capture; they do not by themselves prove that a workflow is active or that every external service operation succeeded.
 - The AI qualification screenshot shows the workflow's four-node structure. The AI node is pinned in the captured editor view.
-- The refreshed follow-up screenshot shows all ten nodes and both decision branches in one view; consult [the architecture diagrams](../architecture.md) and the root README for the documented processing sequence.
+- The refreshed main intake screenshot shows all 23 nodes and exception branches in one view. The refreshed follow-up screenshot shows all ten nodes and both decision branches in one view; consult [the architecture diagrams](../architecture.md) and the root README for the documented processing sequence.
 - The error-handler fallback email is configured but has not been live-tested because it could send a real message.
 - Test executions used synthetic data and pinned external-node outputs. Do not describe those results as live customer transactions or verified external writes.
 
