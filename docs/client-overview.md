@@ -50,7 +50,10 @@ The classification helps an operator assess whether a retry may be appropriate. 
 
 ## The architecture
 
-The solution is separated into four reusable n8n workflows:
+The solution is separated into four reusable n8n workflows. The diagram below the overview explains how they connect to the CRM, AI service, notification channels and sales team.
+
+**[View the client-facing architecture diagram](client-architecture.md)**
+
 
 | Workflow | Responsibility |
 |---|---|
