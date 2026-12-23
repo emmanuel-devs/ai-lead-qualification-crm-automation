@@ -18,6 +18,8 @@ The architecture separates lead intake, AI qualification, follow-up scheduling a
 
 > Portfolio disclosure: This project uses synthetic lead data and simulated external-service responses during testing. It demonstrates workflow architecture and decision logic. It is not presented as a fully live production deployment.
 
+**For a business-focused explanation:** [Read the Client Overview](docs/client-overview.md) — the problem this system addresses, how the four workflows work together and what can be adapted for a client.
+
 ## Visual Architecture & Evidence
 
 The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). The screenshots below show the n8n workflow canvases and Airtable CRM field configuration captured from the project.
