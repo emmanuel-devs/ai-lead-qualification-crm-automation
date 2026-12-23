@@ -1,39 +1,34 @@
-# Screenshot Evidence Checklist
+# Screenshot Evidence
 
-The portfolio evidence set contains eight genuine screenshots: four n8n workflow canvases and four Airtable schema views. Add the original image files to this folder using the filenames below.
+This folder contains eight genuine screenshots captured from the n8n workflow editor and Airtable CRM. The images document the current workflow canvases and the configured Leads table schema.
 
 ## n8n workflow screenshots
 
-1. `01-main-intake-workflow.png` — Lead Intake & Validation (Main) canvas.
-2. `02-ai-qualification-workflow.png` — AI Qualification & Scoring sub-workflow canvas.
-3. `03-follow-up-tracking-workflow.png` — Follow-up Tracking canvas.
-4. `04-error-handling-workflow.png` — Error Handling & Monitoring canvas.
+1. `Lead Intake & Validation (Main).PNG` — main intake canvas showing the validation, duplicate-check, AI qualification, routing and draft-tracking branches.
+2. `Lead System - AI Qualification & Scoring.PNG` — AI sub-workflow showing the qualification input, configuration, AI assessment and response-validation nodes.
+3. `Lead System - Follow-up Tracking.PNG` — scheduled follow-up overview showing the due-lead lookup, follow-up limit decision and its two outcomes. Some internal nodes are collapsed in this capture.
+4. `Lead System - Error Handling & Monitoring.PNG` — shared error workflow showing failure classification, Slack notification and fallback email branches.
 
 ## Airtable CRM schema screenshots
 
-5. `05-crm-schema-part-1.png` — first horizontal section of the Leads table fields.
-6. `06-crm-schema-part-2.png` — second horizontal section of the Leads table fields.
-7. `07-crm-schema-part-3.png` — third horizontal section of the Leads table fields.
-8. `08-crm-schema-part-4.png` — final horizontal section, including follow-up tracking fields.
+5. `CRM Schema – Part 1.PNG` — lead identity and business-detail columns, including `lead_id`, `full_name`, `email`, `company`, `website`, `service_required` and `budget`.
+6. `CRM Schema – Part 2.PNG` — enquiry and qualification columns, including `project_description`, `timeline`, `submitted_at`, `lead_score`, `lead_category` and `ai_summary`.
+7. `CRM Schema – Part 3.PNG` — AI reasoning, missing information, recommended action, review status, lead status and validation notes.
+8. `CRM Schema – Part 4.PNG` — final follow-up tracking columns: `followup_count`, `next_follow_up_at` and `last_follow_up_at`, with repeated anchor columns for continuity.
 
-The Airtable table may contain no records. These images document the existing 22-field CRM schema; they are not intended to demonstrate populated customer data.
+The Airtable captures show the configured schema with an empty grid. They document field configuration, not populated customer records or successful live processing. The screenshots overlap on a few anchor fields because the table is wider than one screen.
 
-## Capture and privacy guidance
+## Evidence and verification boundaries
 
-- Use genuine screenshots captured from the actual n8n editor and Airtable. Do not recreate workflow canvases in a graphics tool and label them as n8n screenshots.
-- Keep workflow node names and connections as legible as practical. A full-canvas view is useful for context; add a close-up only if important labels cannot otherwise be read.
-- Keep Airtable column headers visible. Multiple horizontal views are preferable to one compressed image with unreadable field names.
+- Workflow screenshots show the saved canvas structure and node connections; they do not by themselves prove that a workflow is active or that every external service operation succeeded.
+- The AI qualification screenshot shows the workflow's four-node structure. The AI node is pinned in the captured editor view.
+- The follow-up screenshot has collapsed internal nodes; consult [the architecture diagrams](../architecture.md) and the root README for the documented processing sequence.
+- The error-handler fallback email is configured but has not been live-tested because it could send a real message.
+- Test executions used synthetic data and pinned external-node outputs. Do not describe those results as live customer transactions or verified external writes.
+
+## Privacy and maintenance
+
 - Use synthetic names, emails and company details only.
-- Blur or crop API keys, credential values, authentication headers, private webhook URLs, personal email addresses, workspace identifiers and customer data.
-- Do not present pinned/mock node outputs as live integration proof. If execution screenshots are added later, label them as synthetic/pinned-data tests.
-- Avoid testing the error-handler fallback if it could send a real email.
-
-## Embedding screenshots
-
-After the PNG files have been committed to this folder, embed selected images in the root README with relative paths, for example:
-
-```md
-![Main intake workflow](docs/screenshots/01-main-intake-workflow.png)
-```
-
-Until the image files are added, the diagrams in [docs/architecture.md](../architecture.md) provide the documented workflow architecture.
+- Never commit API keys, credential values, authentication headers, private webhook URLs, personal email addresses or real customer data.
+- If new screenshots are captured, keep node labels and connections readable. A full-canvas overview can be supplemented with close-ups when necessary.
+- If a workflow changes materially, replace its screenshot and update the matching description in this guide and the root README.
