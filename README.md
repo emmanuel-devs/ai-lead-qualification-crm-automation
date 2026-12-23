@@ -20,7 +20,7 @@ The architecture separates lead intake, AI qualification, follow-up scheduling a
 
 ## Visual Architecture & Evidence
 
-The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). The screenshots below show the n8n workflow canvases and Airtable CRM field configuration captured from the project. The main intake canvas has since been rearranged; its current screenshot is due for refresh.
+The workflow diagrams are documented in [Workflow Architecture](docs/architecture.md). The screenshots below show the n8n workflow canvases and Airtable CRM field configuration captured from the project.
 
 These images document the implemented workflow structure and CRM schema. They do not claim live customer processing or independently prove that external Airtable, Slack or Gmail actions succeeded. Test limitations are described in [Testing and Verification](#5-testing-and-verification).
 
@@ -28,7 +28,7 @@ These images document the implemented workflow structure and CRM schema. They do
 
 #### 1. Lead Intake & Validation — main workflow
 
-The main orchestration workflow receives enquiries, validates and normalizes lead data, checks for duplicates, invokes AI qualification, routes leads and records draft-approval status. Its saved canvas has been rearranged into a clearer left-to-right flow with exception branches; the repository image still shows the earlier layout.
+The main orchestration workflow receives enquiries, validates and normalizes lead data, checks for duplicates, invokes AI qualification, routes leads and records draft-approval status. Its saved canvas and repository screenshot now show a clearer left-to-right flow with exception branches.
 
 ![Main Lead Intake and Validation workflow](docs/screenshots/Lead%20Intake%20%26%20Validation%20(Main).PNG)
 
@@ -264,7 +264,7 @@ The Slack-to-email fallback is structurally connected but has not been dynamical
 | Live external integration verification | Pending |
 | Human approval and controlled sending | Pending |
 | Structured enquiry-history storage | Future improvement |
-| Main intake canvas organization | Rearranged; refreshed screenshot pending |
+| Main intake canvas organization | Updated; all 23 nodes and exception branches visible |
 | Follow-up canvas organization | Updated; all ten nodes and both branches visible |
 
 ---
